@@ -1,6 +1,6 @@
 Work-In-Progress.
 
-Mainly used for Github tools testing
+Mainly used for Github tools testing.
 
 ## Getting Started
 
